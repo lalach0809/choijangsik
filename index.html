@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>최 장 식</title>
+  <title>구글 시트 연동 도서 계층 및 노션 슬라이드 뷰어</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
@@ -102,7 +102,7 @@
     }
     
     .notion-h1 {
-      font-size: 1.35rem;
+      font-size: 1.08rem;
       font-weight: 700;
       color: #5b21b6;
       line-height: 1.4;
@@ -112,7 +112,7 @@
       border-bottom: 1.5px solid #e5dec9;
     }
     .notion-h2 {
-      font-size: 1.15rem;
+      font-size: 0.92rem;
       font-weight: 700;
       color: #1e40af;
       line-height: 1.45;
@@ -120,7 +120,7 @@
       margin-bottom: 0.45rem;
     }
     .notion-h3 {
-      font-size: 1.02rem;
+      font-size: 0.816rem;
       font-weight: 600;
       color: #0f766e;
       line-height: 1.5;
@@ -192,34 +192,34 @@
 
     @media (max-width: 1024px) {
       #slideContent {
-        font-size: 1.15rem !important;
+        font-size: 0.92rem !important;
         line-height: 1.8 !important;
       }
       #slideContent .notion-h1 {
-        font-size: 1.9rem !important;
+        font-size: 1.52rem !important;
         line-height: 1.38 !important;
       }
       #slideContent .notion-h2 {
-        font-size: 1.65rem !important;
+        font-size: 1.32rem !important;
         line-height: 1.42 !important;
       }
       #slideContent .notion-h3 {
-        font-size: 1.45rem !important;
+        font-size: 1.16rem !important;
         line-height: 1.48 !important;
       }
       #slideContent .notion-callout,
       #slideContent .notion-quote {
-        font-size: 1.12rem !important;
+        font-size: 0.896rem !important;
         line-height: 1.7 !important;
       }
       #slideContent .notion-code {
-        font-size: 1.0rem !important;
+        font-size: 0.8rem !important;
       }
       #slideContent .notion-inline-code {
-        font-size: 1.05rem !important;
+        font-size: 0.84rem !important;
       }
       #slideTitle {
-        font-size: 1.15rem !important;
+        font-size: 0.92rem !important;
         line-height: 1.4 !important;
       }
       #currentHeadingTitle {
@@ -471,10 +471,10 @@
                 </span>
                 <p id="slideSubtitle" class="text-[10px] sm:text-[11px] font-semibold truncate text-stone-400"></p>
               </div>
-              <h3 id="slideTitle" class="tts-line-block px-1 text-xs sm:text-sm md:text-[15.5px] font-bold leading-[1.8] line-clamp-2 md:line-clamp-none"></h3>
+              <h3 id="slideTitle" class="tts-line-block px-1 text-[9.6px] sm:text-[11.2px] md:text-[12.4px] font-bold leading-[1.8] line-clamp-2 md:line-clamp-none"></h3>
             </div>
 
-            <div id="slideContent" class="flex-1 overflow-y-auto custom-scrollbar text-xs sm:text-sm md:text-[15.5px] leading-[1.8] pr-1.5 pb-4 font-normal">
+            <div id="slideContent" class="flex-1 overflow-y-auto custom-scrollbar text-[9.6px] sm:text-[11.2px] md:text-[12.4px] leading-[1.8] pr-1.5 pb-4 font-normal">
               <div class="h-full flex flex-col items-center justify-center text-stone-400 text-xs sm:text-sm p-8 text-center">
                 <i class="fa-solid fa-book-open text-3xl text-amber-700/40 mb-3"></i>
                 <p class="font-bold text-stone-600 mb-1">도서 분류 체계를 선택해주세요</p>
@@ -1724,7 +1724,7 @@
         }
         if (slideTitle) {
           slideTitle.textContent = cur.title;
-          slideTitle.className = `tts-line-block px-1 text-xs sm:text-sm md:text-[15.5px] font-bold leading-[1.8] transition-colors ${theme.text}`;
+          slideTitle.className = `tts-line-block px-1 text-[9.6px] sm:text-[11.2px] md:text-[12.4px] font-bold leading-[1.8] transition-colors ${theme.text}`;
         }
       } else {
         if (sHeader) sHeader.classList.add("hidden");
